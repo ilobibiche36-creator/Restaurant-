@@ -8,9 +8,9 @@ window.RESTAURANT_CONFIG = {
   name: "La Bonne Table",
   tagline: "La générosité du goût, le plaisir du partage.",
   description: "Restaurant chaleureux proposant des saveurs congolaises et internationales, préparées avec soin.",
-  address: "[ADRESSE]",
+  address: "[Boma ville]",
   phone: "",
-  whatsapp: "",
+  whatsapp: "243 890 555 653",
   email: "",
   mapQuery: "[ADRESSE]",
   currency: {
@@ -19,13 +19,13 @@ window.RESTAURANT_CONFIG = {
     note: "Conversion indicative selon le taux configuré par le restaurant."
   },
   hours: [
-    { day: "Lundi", time: "À renseigner" },
-    { day: "Mardi", time: "À renseigner" },
-    { day: "Mercredi", time: "À renseigner" },
-    { day: "Jeudi", time: "À renseigner" },
-    { day: "Vendredi", time: "À renseigner" },
-    { day: "Samedi", time: "À renseigner" },
-    { day: "Dimanche", time: "À renseigner" }
+    { day: "Lundi", time: "9h00 à 17h00" },
+    { day: "Mardi", time: "9h00 à 17h00" },
+    { day: "Mercredi", time: "9h00 à 17h00" },
+    { day: "Jeudi", time: "9h00 à 17h00" },
+    { day: "Vendredi", time: "9h00 à 17h00" },
+    { day: "Samedi", time: "9h00 à 17h00" },
+    { day: "Dimanche", time: "9h00 à 17h00" }
   ],
   social: {
     facebook: "",
